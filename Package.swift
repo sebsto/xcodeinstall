@@ -18,7 +18,7 @@ let package = Package(
         .executable(name: "xcodeinstall", targets: ["xcodeinstall"])
     ],
     dependencies: [
-        .package(url: "https://github.com/apple/swift-log.git", from: "1.17.1"),
+        .package(url: "https://github.com/apple/swift-log.git", from: "1.18.0"),
         .package(url: "https://github.com/apple/swift-argument-parser.git", from: "1.8.2"),
         .package(url: "https://github.com/apple/swift-crypto", from: "5.2.0"),
         .package(url: "https://github.com/apple/swift-system", from: "1.9.0"),
