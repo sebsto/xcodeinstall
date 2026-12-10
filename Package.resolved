@@ -60,8 +60,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/soto-project/soto.git",
       "state" : {
-        "revision" : "19c212921c56125ab40ca91213e97890aef8be1b",
-        "version" : "7.17.0"
+        "revision" : "485f4fd023507d0411033b42e96ff3a5ad6c3d77",
+        "version" : "7.18.1"
       }
     },
     {
