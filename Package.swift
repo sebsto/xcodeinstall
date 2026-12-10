@@ -31,7 +31,7 @@ let package = Package(
         .package(url: "https://github.com/soto-project/soto.git", from: "7.18.1"),     
         .package(url: "https://github.com/adam-fowler/swift-srp", from: "2.4.1"),
 
-        .package(url: "https://github.com/tuist/Noora", .upToNextMajor(from: "0.57.8")),        
+        .package(url: "https://github.com/tuist/Noora", .upToNextMajor(from: "0.57.9")),        
         .package(url: "https://github.com/saagarjha/unxip.git", from: "3.2.0")
     ],
 
